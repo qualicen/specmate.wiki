@@ -4,7 +4,7 @@
 **TODO**
 
 ## First steps
-* How to setup a Specmate development environment
+* [How to setup a Specmate development environment](https://github.com/qualicen/specmate/blob/develop/README.md)
 * How to setup a Specmate release version
 * Introduction to developing Specmate
 
