@@ -28,6 +28,6 @@
 * The detection and generation timeline
 
 ### Reviews & Testing
-* Reviewing a pull request
+* [Reviewing a pull request](https://github.com/qualicen/specmate/wiki/Reviewing-a-Pull-Request)
 * Automatic tests
 
