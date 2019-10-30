@@ -5,29 +5,29 @@
 
 ## First steps
 * [How to setup a Specmate development environment](https://github.com/qualicen/specmate/blob/develop/README.md)
-* How to setup a Specmate release version
-* Introduction to developing Specmate
+* [[How to Setup a Specmate Release Version]]
+* [[Introduction to Developing Specmate]]
 
 ## Developing Specmate
-* Workflow
-* Troubleshooting and dark rituals
+* [[Workflow]]
+* [[Troubleshooting and Dark Rituals]]
 
 ### Frontend
-* Code Overview
-* Styleguide
+* [[Frontend Code Overview]]
+* [[Frontend Styleguide]]
 
 ### Backend
-* Code Overview
-* Styleguide
+* [[Backend Code Overview]]
+* [[Backend Styleguide]]
 * Processes
-    * How to make changes to the data model
+    * [[How to make changes to the data model]]
 
 ### Automated Cause-Effect Detection
 * [Understanding the automated Cause-Effect Detection](https://www.qualicen.de/blog/?p=725)
-* [Introduction to *.spec files](https://github.com/qualicen/specmate/wiki/An-introduction-to-*.spec-files)
-* The detection and generation timeline
+* [[An Introduction to *.spec files]]
+* [[The Detection and Generation Pipeline]]
 
 ### Reviews & Testing
-* [Reviewing a pull request](https://github.com/qualicen/specmate/wiki/Reviewing-a-Pull-Request)
-* Automatic tests
+* [[Reviewing a pull request]]
+* [[Automatic tests]]
 
