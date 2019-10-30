@@ -23,7 +23,8 @@
     * How to make changes to the data model
 
 ### Automated Cause-Effect Detection
-* Introduction to *.spec files
+* [Understanding the automated Cause-Effect Detection](https://www.qualicen.de/blog/?p=725)
+* [Introduction to *.spec files](https://github.com/qualicen/specmate/wiki/An-introduction-to-*.spec-files)
 * The detection and generation timeline
 
 ### Reviews & Testing
