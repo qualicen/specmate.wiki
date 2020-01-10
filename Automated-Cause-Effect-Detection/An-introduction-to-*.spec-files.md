@@ -46,8 +46,10 @@ Instead of subtrees also POS-Tags can be used.
 This rule matches sentences where subtree _A_ is connected to an article (POS-Tag: AT) by the dependency _dep_ and the article is connected with subtree _B_ by dependency _dep2_.
 ### Use multiple rules in one rule-definition
 If a sentence should match multiple rules, every new rule can be written in a new line.  
-`[A] - dep -> [B]`  
-`[A] - det -> AT`  
+```
+[A] - dep -> [B]  
+[A] - det -> AT  
+```
 This rules matches sentences where a subtree _A_ exists which is connected to _B_ **and** _A_ is connected with an article (POS-Tag: AT) by the dependency _det_ for determiner.  
 ### Using specific words
 If a rule should match specific words, these can be used instead of subtrees or POS-Tags.  
