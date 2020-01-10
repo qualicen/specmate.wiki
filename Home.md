@@ -1,7 +1,8 @@
 # Specmate Wiki
 
 ## Introduction
-**TODO**
+This is the Wiki for the Web-based Modeling and Test-Generation Tool Specmate intended for developers. 
+For using Specmate please refer to our [documentation](https://github.com/qualicen/specmate/blob/develop/documentation/specmate-quick-start.md). 
 
 ## First steps
 * [How to setup a Specmate development environment](https://github.com/qualicen/specmate/blob/develop/README.md)
