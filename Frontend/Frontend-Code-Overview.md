@@ -21,5 +21,8 @@ The angular components, services, directives and modules.
 #### util
 Utility functions.
 
+#### validation
+All validators used to validate the models
+
 ### assets
 Go into the ```assets``` folder. Here are also the translation files.
