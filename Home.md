@@ -31,6 +31,6 @@ If you are a user of Specmate please refer to our [documentation](https://github
 * [[The Detection and Generation Pipeline]]
 
 ### Reviews & Testing
-* [[Reviewing a pull request]]
+* [[Pull requests]]
 * [[Automatic tests]]
 
