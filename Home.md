@@ -1,8 +1,10 @@
 # Specmate Wiki
 
 ## Introduction
-This is the Wiki for the Web-based Modeling and Test-Generation Tool Specmate intended for developers. 
-For using Specmate please refer to our [documentation](https://github.com/qualicen/specmate/blob/develop/documentation/specmate-quick-start.md). 
+Welcome to Snowplow - the open-source, web-scale analytics platform powered by Hadoop, Spark, Hive and Redshift.
+
+This wiki is the main source of documentation for developers working with (or contributing to) the Specmate project. If this is your first time hearing about Specmate, we recommend starting [here](https://specmate.io/).
+If you are a user of Specmate please refer to our [documentation](https://github.com/qualicen/specmate/blob/develop/documentation/specmate-quick-start.md). 
 
 ## First steps
 * [How to setup a Specmate development environment](https://github.com/qualicen/specmate/blob/develop/README.md)
