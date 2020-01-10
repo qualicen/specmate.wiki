@@ -7,7 +7,7 @@ This wiki is the main source of documentation for developers working with (or co
 If you are a user of Specmate please refer to our [documentation](https://github.com/qualicen/specmate/blob/develop/documentation/specmate-quick-start.md). 
 
 ## First steps
-* [How to setup a Specmate development environment](https://github.com/qualicen/specmate/blob/develop/README.md)
+* [[How to setup a Specmate development environment]]
 * [[How to Setup a Specmate Release Version]]
 * [[Introduction to Developing Specmate]]
 
