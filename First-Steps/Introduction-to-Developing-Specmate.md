@@ -1,5 +1,8 @@
-# OSGi
+Specmate is an Angluar based Web Application with a (OSGi-based) Java backend. 
+Currently Angular 8 and Java 11 is used. 
 
+# OSGi
+The backend is an OSGi-based application which enforces a modular architecture for developing and deploying  applications and libraries. If you have not heard about OSGi yet, see the related references.
 ## Useful links
 * https://enroute.osgi.org/
 
