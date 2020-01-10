@@ -1,3 +1,4 @@
+# Creating a pull request
 1. Assign Trellocard to Person
 2. Move Trellocard to column ‘In Progress’
 3. Create branch 
@@ -9,3 +10,10 @@
 9. If necessary, incorporate changes and have them reviewed 
 10. Reviewer merges branch, if the changes are approved
 11. Move Trellocard to column ‘To Deploy’ (Remove persons from Card)
+
+# Reviewing a pull request
+1. Check if related Travis build passed ("All checks have passed")
+2. Check if there a major merge conflicts 
+3. Checkout branch 
+4. Test functionality on local machine
+5. Check if added code complies to style guide 
