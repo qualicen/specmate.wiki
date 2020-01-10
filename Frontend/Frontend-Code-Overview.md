@@ -1,1 +1,1 @@
-**TODO**
+TODO: Define coarse structure of current frontend.
