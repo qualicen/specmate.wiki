@@ -1,4 +1,6 @@
-Useful links about OSGi:
+# OSGi
+
+## Useful links
 * https://enroute.osgi.org/
 
 * https://osgi.org/specification/osgi.core/7.0.0/framework.service.html
@@ -8,7 +10,7 @@ Useful links about OSGi:
 * http://blog.vogella.com/category/osgi/
 
 
-
+# Configuration properties
 Create dummy library folder:
 
 `project.projects = file`
