@@ -57,7 +57,7 @@ _A_ has the determiner _the_. Case-sensivity is not important.
 If a word should have only one specific POS-Tag, this can be forced by the following:  
 `AT:'the'`  
 ### Specifying words/POS-Tags with subtrees
-Words/Postags can be specified as a subtree.  
+Words/POS-tags can be specified as a subtree.  
 `'the':[TMP]`
 The _the_ is the head of the _TMP_ subtree and is not considered in the final result, because it is the _TMP_ subtree.
 ### Multiple words as one element
