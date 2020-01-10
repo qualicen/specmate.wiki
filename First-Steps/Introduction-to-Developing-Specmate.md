@@ -10,6 +10,7 @@ Useful links about OSGi:
 
 
 Create dummy library folder:
+
 `project.projects = file`
 
 
