@@ -21,10 +21,10 @@ The angular components, services, directives and modules.
 * **actions:** TODO
 * **common:** TODO
 * **data:** TODO
-* forms: TODO
-* navigation: TODO
-* specmate: TODO
-* views: TODO
+* **forms:** TODO
+* **navigation:** TODO
+* **specmate:** TODO
+* **views:** TODO
 
 #### util
 Utility functions.
