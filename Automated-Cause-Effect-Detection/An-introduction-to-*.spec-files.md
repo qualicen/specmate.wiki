@@ -1,5 +1,3 @@
-# TODO
-
 *.spec files are used to to define rules and tags for the Natural-Language-Processing which can be used by Specmate to analyses requirements.
 
 ## Structure of a definition in Spec-Files
