@@ -8,8 +8,9 @@
 7. Create pull request, add a reviewer and insert the link to the trello-card
 8. Add Trellocard to column ‘Review’ and add Reviewer, add date if necessary
 9. If necessary, incorporate changes and have them reviewed 
-10. Reviewer merges branch, if the changes are approved
-11. Move Trellocard to column ‘To Deploy’ (Remove persons from Card)
+10. Developer merges branch, if the changes are approved
+11. Delete Branch
+12. Move Trellocard to column ‘To Deploy’ (Remove persons from Card)
 
 # Reviewing a pull request
 1. Check if related Travis build passed ("All checks have passed")
