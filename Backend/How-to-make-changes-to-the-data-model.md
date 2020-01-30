@@ -1,4 +1,3 @@
-**IN PROGRESS**  
 This is a description of the steps that must be taken to change the data model in Specmate, e.g. to add a new attribute.
 
 1. **Change the ecore model**: Add your changes to the _specmate.ecore_ and/or _user.ecore_ in the _specmate-model-ecore_ bundle.
