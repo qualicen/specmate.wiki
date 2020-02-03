@@ -10,3 +10,4 @@ This is a description of the steps that must be taken to change the data model i
 8. **Build the UI**: Rebuild the UI. 
 9. **Optional: Clean projects**: It could be helpful to clean the project.
 10. **Optional: Adapt the factory**: Add the changes to the factory in the _web\src\app\factory_ folder in the frontend.
+11. **Optional: Adapt the field-meta**: Maybe you have to change the _field-meta_ in the _web\src\app\model\meta_ folder in the frontend.
