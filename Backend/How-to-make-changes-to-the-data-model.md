@@ -2,7 +2,6 @@ This is a description of the steps that must be taken to change the data model i
 
 1. **Change the ecore model**: Add your changes to the _specmate.ecore_ and/or _user.ecore_ in the _specmate-model-ecore_ bundle.
 2. **Change the model version**: Change the version number of the model in the _specmate.ecore_ and _user.ecore_ (in textmode). The version number corresponds to the current date according to the format: _YYYYMMDD_
-3. **Change the tests**: So that all tests are still working, the version must also be adapted there. Update the following tests: _specmate-integration-test_ > _AuthenticationTest.java_
 4. **Write a migrator**: Write a migrator for the new version in the _specmate-migration_ bundle  (in the pattern of the other migrators). 
 5. **Generate Java-classes**: Open the _specmate.genmodel_ file in the _specmate-model-ecore_ bundle, click right on _Specmate_ and click _Generate Model Code_. Repeat it with the _user.genmodel_.
 6. **Optional: Delete plugin files**: If errors occur, delete the _build.properties_, _plugin.properties_ and _plugin.xml_ files in the _specmate-model-gen_ bundle. 
