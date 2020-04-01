@@ -9,7 +9,7 @@ The following steps are recommended to set up the development environment for Sp
 6. Import all projects in the bundles folder into your Eclipse workspace
 
 ## Setup Development Environment for Frontend:
-1. Install [nodeJS](https://nodejs.org/en/download/): Version 11.0.0
+1. Install [nodeJS](https://nodejs.org/en/download/): Version 11.0.0 (at least)
 2. Install [Visual Studio Code](https://code.visualstudio.com/)
 3. Optional: Install VS Code Extensions to make your life easier:
     - Angular (newest version) TypeScript Snippets
