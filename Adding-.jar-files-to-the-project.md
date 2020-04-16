@@ -1,3 +1,5 @@
+# Check if .jar is already bundled 
+By dragging the .jar file to the 'Local' Repository in Eclipse, you can check if the .jar is already bundled (i.e. includes a Manifest) and can be directly used.
 
 # How to add non bundled jars to the project
 In order to add a jar which is not a bundled .jar, follow the following steps: 
