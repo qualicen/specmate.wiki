@@ -25,6 +25,7 @@ If you are a user of Specmate please refer to our [documentation](https://github
 * [[Backend Styleguide]]
 * **Processes**
     * [[How to make changes to the data model]]
+    * [[How to add non bundled jars to the project]]
 
 ### Automated Cause-Effect Detection
 * [Understanding the automated Cause-Effect Detection](https://www.qualicen.de/blog/?p=725)
