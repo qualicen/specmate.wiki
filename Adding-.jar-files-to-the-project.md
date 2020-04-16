@@ -14,3 +14,5 @@ In order to add a jar which is not a bundled .jar, follow the following steps:
 4.3 Import everything bei specifying: Import-Package: *
 5. Add the project to the build path of the project where you want to use the jar, by adding the name of the created project in the bnd.bnd file of the project where you want to use the jar
 6. Go to the dev-specmate-all.bndrun file and click on 'Resolve' after a certain time a dialog appears, where possible issues are presented. Click on Finish.
+
+# Adding .jar files with dependencies
