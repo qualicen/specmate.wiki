@@ -1,3 +1,5 @@
+
+# How to add non bundled jars to the project
 In order to add a jar which is not a bundled .jar, follow the following steps: 
 
 1. Create a new OSGi project
