@@ -5,7 +5,7 @@ By dragging the .jar file to the 'Local' Repository in Eclipse, you can check if
 In order to add a jar which is not a bundled .jar, follow the following steps: 
 
 1. Create a new OSGi project
-2. Add a new folder within the created project named 'jar'
+2. Add a new folder within the created project named 'jar' and create a .gitignore file in the jar folder containing "!*.jar"
 3. Copy the .jar file into the jar folder
 4. Go to the bnd.bnd file in the created project and select the 'Source' tab 
 4.1 Add the .jar file to the build path: -buildpath: jar/NameOfCharYouWantToAdd.jar;version=file
