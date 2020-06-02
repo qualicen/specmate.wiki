@@ -2,8 +2,8 @@ This is a description of the steps that must be taken to change the data model i
 
 1. **Change the ecore model**: Add your changes to the _specmate.ecore_ and/or _user.ecore_ in the _specmate-model-ecore_ bundle.
 2. **Change the model version**: Change the version number of the model in the _specmate.ecore_ and _user.ecore_ (in textmode). The version number corresponds to the current date according to the format: _YYYYMMDD_
-4. **Write a migrator**: Write a migrator for the new version in the _specmate-migration_ bundle  (in the pattern of the other migrators). 
-5. **Generate Java-classes**: Open the _specmate.genmodel_ file in the _specmate-model-ecore_ bundle, click right on _Specmate_ and click _Generate Model Code_. Repeat it with the _user.genmodel_.
+4. **Generate Java-classes**: Open the _specmate.genmodel_ file in the _specmate-model-ecore_ bundle, click right on _Specmate_ and click _Generate Model Code_. Repeat it with the _user.genmodel_.
+5. **Write a migrator**: Write a migrator for the new version in the _specmate-migration_ bundle  (in the pattern of the other migrators). 
 6. **Optional: Delete plugin files**: If errors occur, delete the _build.properties_, _plugin.properties_ and _plugin.xml_ files in the _specmate-model-gen_ bundle. 
 7. **Generate TypeScript-files**: In the _specmate-model-generators-typescript_ bundle click right on the _Generate Typescript_Specmate.launch_ > _Run as_ > _Generate Typescript_Specmate_. Repeat it for the _Generate Typescript_User.launch_ file.
 8. **Optional: Adapt the factory**: Add the changes to the factory in the _web\src\app\factory_ folder in the frontend.
