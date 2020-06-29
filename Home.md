@@ -33,6 +33,7 @@ If you are a user of Specmate please refer to our [documentation](https://github
 * [Understanding the automated Cause-Effect Detection](https://www.qualicen.de/blog/?p=725)
 * [[An Introduction to *.spec files]]
 * [[The Detection and Generation Pipeline]]
+* [[Spacy as NLP Pipeline]]
 
 ### Reviews & Testing
 * [[Pull requests]]
