@@ -27,6 +27,7 @@ If you are a user of Specmate please refer to our [documentation](https://github
 * **Processes**
     * [[How to make changes to the data model]]
     * [[Adding .jar files to the project]]
+* [[Activate HTTPS]]
 
 ### Automated Cause-Effect Detection
 * [Understanding the automated Cause-Effect Detection](https://www.qualicen.de/blog/?p=725)
