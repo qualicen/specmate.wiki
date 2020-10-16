@@ -1,5 +1,8 @@
 The following steps are recommended to set up the development environment for Specmate 
 
+## Preparation
+0. Check out the Specmate GIT repository to your computer
+
 ## Setup Development Environment for Backend:
 1. Install Java 11 ([AdoptOpenJDK](https://adoptopenjdk.net/): Version: OpenJDK 11, JVM: HotSpot) 
 2. Install [Eclipse 2019-06 Modeling Tools](https://www.eclipse.org/downloads/packages/release/2019-03/r): Select _Eclipse Modeling Tools_ in the Eclipse-Installer
