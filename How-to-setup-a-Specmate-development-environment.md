@@ -5,7 +5,7 @@ The following steps are recommended to set up the development environment for Sp
 
 ## Setup Development Environment for Backend:
 1. Install Java 11 ([AdoptOpenJDK](https://adoptopenjdk.net/): Version: OpenJDK 11, JVM: HotSpot) 
-2. Install [Eclipse 2019-06 Modeling Tools](https://www.eclipse.org/downloads/packages/release/2019-03/r): Select _Eclipse Modeling Tools_ in the Eclipse-Installer
+2. Install [Eclipse 2020-03 Modeling Tools](https://www.eclipse.org/downloads/packages/release/2020-03/r): Select _Eclipse Modeling Tools_ in the Eclipse-Installer
 3. Set AdoptOpenJDK as default JDK for Eclipse
 4. Install Bndtools in Eclipse: _Help > Eclipse Marketplace..._, install _Bndtools 4.2.0 REL_
 5. Install Acceleo in Eclipse: _Help > Install new Software...>Add..._, Location: http://download.eclipse.org/acceleo/updates/releases/3.7
