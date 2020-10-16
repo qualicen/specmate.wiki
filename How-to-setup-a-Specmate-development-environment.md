@@ -7,7 +7,7 @@ The following steps are recommended to set up the development environment for Sp
 1. Install Java 11 ([AdoptOpenJDK](https://adoptopenjdk.net/): Version: OpenJDK 11, JVM: HotSpot) 
 2. Install [Eclipse 2020-03 Modeling Tools](https://www.eclipse.org/downloads/packages/release/2020-03/r): Select _Eclipse Modeling Tools_ in the Eclipse-Installer
 3. Set AdoptOpenJDK as default JDK for Eclipse
-4. Install Bndtools in Eclipse: _Help > Eclipse Marketplace..._, install _Bndtools 4.2.0 REL_
+4. Install Bndtools in Eclipse: _Help > Eclipse Marketplace..._, install _Bndtools 5.2.0 REL_
 5. Install Acceleo in Eclipse: _Help > Install new Software...>Add..._, Location: http://download.eclipse.org/acceleo/updates/releases/3.7
 6. Import all projects in the bundles folder into your Eclipse workspace
 
@@ -23,7 +23,7 @@ The following steps are recommended to set up the development environment for Sp
 5. Run `npm run init` to update the js-Packages (Should be run in the beginning of every development session)
 
 ## Start Specmate:
-1. Build the UI in VS Code by running `npm run build` or use `Ctrl+Shift+B`
+1. Build the UI in VS Code by running `npm run build-dev` or use `Ctrl+Shift+B`
 2. Refresh the _specmate-ui-core_ bundle in Eclipse (if not done automatically)
 3. Start Specmate by run _specmate-std-env > dev-specmate-all.bnd_ in Eclipse
 4. Open the browser on _localhost:8080_
