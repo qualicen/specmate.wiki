@@ -11,3 +11,7 @@ If you update something in the UI and it does not show up follow these steps:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * In Eclipse: Project → Clean
 
+Problems with the bundles:
+- In Eclipse: Project → Clean
+- Delete all generated files with the following command (GitBash on Windows): `find . -name generated -exec rm -rf {} \;`
+
