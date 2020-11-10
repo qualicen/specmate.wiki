@@ -9,7 +9,7 @@ This page lists all services, which are provided by the backend via the REST-int
 | DeleteService | delete | DELETE | Delete an element |
 | DetailsService | details | GET | Return an element (Gets overwritten by connectors) |
 | DetailsService | details | PUT | Update the element (Gets overwritten by connectors) |
-| ListRecursiveService | listRecursive | GET | Return all descendents (children and children of children... |
+| ListRecursiveService | listRecursive | GET | Return all descendents (children and children of children...) |
 | ListService | list | GET | Return all direct children |
 | ListService | list | POST | Create a new direct child |
 | ModelImageService | listModelImage | GET | Return an png-image of a model |
