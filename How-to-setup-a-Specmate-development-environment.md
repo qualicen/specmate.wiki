@@ -16,7 +16,8 @@ The following steps are recommended to set up the development environment for Sp
 2. Install [Visual Studio Code](https://code.visualstudio.com/)
 3. Optional: Install VS Code Extensions to make your life easier:
     - Angular (newest version) TypeScript Snippets
-    -  Bootstrap 4 & Font awesome snippets 
+    - Angular Language Service
+    - Bootstrap 4 & Font awesome snippets 
     - NgBootstrap Snippets
     - TSLint
 4. Open the folder _web_ in VS Code
