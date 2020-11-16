@@ -23,7 +23,7 @@ If you are a user of Specmate please refer to our [documentation](https://github
 ### Backend
 * [[Backend Code Overview]]
 * [[Backend Styleguide]]
-* [[Backend Services]]
+* [[Backend REST Services]]
 * **Processes**
     * [[How to make changes to the data model]]
     * [[Adding .jar files to the project]]
