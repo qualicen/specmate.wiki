@@ -29,6 +29,7 @@ If you are a user of Specmate please refer to our [documentation](https://github
     * [[Adding .jar files to the project]]
 * [[Activate HTTPS]]
 * [[Run Specmate behind a reverse proxy]]
+* [[Specmate with Oracle DB]]
 
 ### Automated Cause-Effect Detection
 * [Understanding the automated Cause-Effect Detection](https://www.qualicen.de/blog/?p=725)
