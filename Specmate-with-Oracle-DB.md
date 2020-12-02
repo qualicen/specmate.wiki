@@ -5,7 +5,7 @@
 1. Download [SQL Developer](https://www.oracle.com/tools/downloads/sqldev-downloads.html) and Oracle Database ([Oracle Database Express Edition](https://www.oracle.com/database/technologies/xe-downloads.html)(smaller download) or [Oracle Database](oracle.com/database/technologies/oracle-database-software-downloads.html)). You have to register.
 2. Install the Oracle Database. You have to set a password.
 3. Connect with SQL Developer to the Oracle DB. Create new connection in SQL Developer
-    * If you are using a pre-configured VM the credentials may differ. See hints on [Oracle on MacOs](##for_macOs).   
+    * If you are using a pre-configured VM the credentials may differ. See hints on [Oracle on MacOs](#for_macos).   
     * If you are using the Oracle XE (and maybe Oracle Database, but not tested) the following credentials work 
         1. Username: system
         2. Password: _predefined password on installation of the DB_
