@@ -1,4 +1,8 @@
 # Use Spacmate with Oracle Database
+## Content
+- [For Windows](#for-windows)
+- [For MacOS](#for_macos)
+- [Troubleshoot](#troubleshoot)
 
 ## For Windows
 
@@ -47,3 +51,10 @@ Credentials for pre-configured VM:
 * Service name: orcl
 
 Due to the other credential on step 6.ii. the _oracle.jdbcConnection_ must be adapted.
+
+## Troubleshoot
+If you can't connect to the database on a Windows PC, it is possible that the Windows-Listener is not started. To check the status of the listener type use the following command on Powershell (with admin rights):  
+  > lsnrctl status   
+
+To start it, use  
+  > lsnrctl start  
