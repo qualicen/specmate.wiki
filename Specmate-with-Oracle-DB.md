@@ -1,7 +1,7 @@
 # Use Spacmate with Oracle Database
 ## Content
 - [For Windows](#for-windows)
-- [For MacOS](#for_macos)
+- [For MacOS](#for-macos)
 - [Troubleshoot](#troubleshoot)
 
 ## For Windows
