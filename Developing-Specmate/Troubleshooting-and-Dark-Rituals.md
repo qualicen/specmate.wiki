@@ -16,5 +16,5 @@
 - Delete all generated files with the following command (GitBash on Windows): `find . -name generated -exec rm -rf {} \;`
 
 ### Reindex the lucene search results:
-call localhost:8080/services/rest/reindex
+call` localhost:8080/services/rest/reindex`
 
