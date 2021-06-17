@@ -6,12 +6,15 @@ The following commands are supported by Specmate:
 
 To build a dist: ```npm run build```, or Press ```CTRL+SHIFT+B``` in Visual Studio Code, having this folder opened.
 
+To build i18n: ```npm run extract```
+
 To clean: ```npm run clean```
 
 ## Compile
 
 - ```npm run build-dev``` compiles everything and deploys it in a developer friendly version on the server.
 - ```npm run build-prod``` compiles everything and deploys it in a production friendly version on the server.
+- ```npm run extract``` builds the i18n files for English and German translation
 
 ## Utilities
 
