@@ -41,3 +41,5 @@ If you are a user of Specmate please refer to our [documentation](https://github
 * [[Pull requests]]
 * [[Automatic tests]]
 
+## Documentation
+
