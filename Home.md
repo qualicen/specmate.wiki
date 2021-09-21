@@ -42,4 +42,4 @@ If you are a user of Specmate please refer to our [documentation](https://github
 * [[Automatic tests]]
 
 ## Documentation
-
+* [[Create PDF-Documentation]]
