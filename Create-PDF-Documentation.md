@@ -2,4 +2,4 @@
 2. Open the markdown-version of the documentation
 3. Disable header and footer in the settings
 3. Press F1
-4. select 'Markdown PDF:Export(pdf)
+4. Select 'Markdown PDF:Export(pdf)
