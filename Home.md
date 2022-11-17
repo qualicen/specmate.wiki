@@ -27,7 +27,7 @@ If you are a user of Specmate please refer to our [documentation](https://github
 * [[Activate HTTPS]]
 * [[Run Specmate behind a reverse proxy]]
 * [[Specmate with Oracle DB]]
-* [[[How to install a self signed certificate]]
+* [[How to install a self signed certificate]]
 
 ### Automated Cause-Effect Detection
 * [Understanding the automated Cause-Effect Detection](https://www.qualicen.de/blog/?p=725)
