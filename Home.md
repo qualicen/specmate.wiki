@@ -18,7 +18,6 @@ If you are a user of Specmate please refer to our [documentation](https://github
 * [[Frontend Commands]]
 
 ### Backend
-* [[Backend Styleguide]]
 * [[Backend REST Services]]
 * **Processes**
     * [[How to make changes to the data model]]
