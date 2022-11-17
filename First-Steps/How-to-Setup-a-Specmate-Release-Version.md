@@ -1,10 +1,9 @@
-**TODO**
-
 ## Release
 
-- Set new Release Name (in webpack.common.js)
-- Merge into master (Reviewer needed)
-- Create a new release in Github with name and tag $(Release Name)
-- On the specmate server:
-    - Backup database
-    - run ./update.sh in GIT/specmate-docker
+- To create a new release use the [dist tool](https://github.com/qualicen/specmate/tree/develop/dist) in the repository
+- Run `./deploy.sh` with the following options
+  - b: Build specmate
+  - r: Create and push tag <VERSION> to git
+  - z: Create an example distributable with requirements and config
+- Example: `./deploy.sh bz v0.5.0` to set the specmate version to 0.5.0, build specmate and create a distributable package
+- The created jar files will be in the directory `dist/jars`, a package with example requirements and example config will be in directory `deploy` (when -z version is used)
