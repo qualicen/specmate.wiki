@@ -9,7 +9,6 @@ If you are a user of Specmate please refer to our [documentation](https://github
 ## First steps
 * [[How to setup a Specmate development environment]]
 * [[How to Setup a Specmate Release Version]]
-* [[Introduction to Developing Specmate]]
 
 ## Developing Specmate
 * [[Workflow]]
