@@ -11,8 +11,6 @@ If you are a user of Specmate please refer to our [documentation](https://github
 * [[How to Setup a Specmate Release Version]]
 
 ## Developing Specmate
-* [[Workflow]]
-* [[Troubleshooting and Dark Rituals]]
 
 ### Frontend
 * [[Frontend Code Overview]]
