@@ -4,7 +4,7 @@
 Welcome to Specmate - the open-source, web-based modeling and test-generation tool.
 
 This wiki is the main source of documentation for developers working with (or contributing to) the Specmate project. If this is your first time hearing about Specmate, we recommend starting [here](https://specmate.io/).
-If you are a user of Specmate please refer to our [documentation](https://github.com/qualicen/specmate/blob/develop/documentation/specmate-quick-start.md). 
+If you are a user of Specmate please refer to our [documentation](https://github.com/qualicen/specmate/blob/develop/documentation). 
 
 ## First steps
 * [[How to setup a Specmate development environment]]
