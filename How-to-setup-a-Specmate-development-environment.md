@@ -28,5 +28,4 @@ The following steps are recommended to set up the development environment for Sp
 2. Refresh the _specmate-ui-core_ bundle in Eclipse (if not done automatically)
 3. Start Specmate by run _specmate-std-env > dev-specmate-all.bnd_ in Eclipse
 4. Open the browser on _localhost:8080_
-5. The _test-data_ project contains some sample requirements. The user and password are arbitrary
-6. Have fun with Specmate
+5. Log into the _example_ project with username "exampleuser" and password "examplepass".
