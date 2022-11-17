@@ -1,4 +1,3 @@
-_** IN PROGRESS**_
 This page lists all services, which are provided by the backend via the REST-interface.
 
 ## Login
@@ -27,7 +26,7 @@ This page lists all services, which are provided by the backend via the REST-int
 | ------------- |-------------| -----| ---- |
 | ProjectNames| projectnames| GET| Retrieves all configured projects |
 
-## CONNECTORS
+## Connectors
 
 | Service name | REST-Call | HTTP-Method | Description
 | ------------- |-------------| -----| ---- |
@@ -35,7 +34,7 @@ This page lists all services, which are provided by the backend via the REST-int
 | TestExportListService | exporterlist | GET | Returns a list of configured exporters |
 | TestExportService | export | GET | Exports a given test using a given exporter |
 
-## SEARCH
+## Search
 
 | Service name | REST-Call | HTTP-Method | Description
 | ------------- |-------------| -----| ---- |
