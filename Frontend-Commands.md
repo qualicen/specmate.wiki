@@ -2,9 +2,7 @@ The following commands are supported by Specmate:
 
 ## Initialize everything:
 
-- ```npm run init``` (You should run this in the beginning of every development session)
-
-To build a dist: ```npm run build```, or Press ```CTRL+SHIFT+B``` in Visual Studio Code, having this folder opened.
+- ```npm run init``` (You should run this in the beginning of every development session; this includes `npm install`)
 
 To build i18n: ```npm run extract```
 
