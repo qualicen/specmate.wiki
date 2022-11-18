@@ -14,7 +14,6 @@ If you are a user of Specmate please refer to our [documentation](https://github
 
 ### Frontend
 * [[Frontend Code Overview]]
-* [[Frontend Styleguide]]
 * [[Frontend Commands]]
 
 ### Backend
